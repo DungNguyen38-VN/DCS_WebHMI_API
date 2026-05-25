@@ -1,0 +1,125 @@
+ABP CLI 10.1.1
+1. HTTP request attempt failed to https://raw.githubusercontent.com/abpframework/abp/dev/latest-versions.json with an error: The SSL connection could not be established, see inner exception.. Waiting 2 secs for the next try...
+2. HTTP request attempt failed to https://raw.githubusercontent.com/abpframework/abp/dev/latest-versions.json with an error: The SSL connection could not be established, see inner exception.. Waiting 4 secs for the next try...
+3. HTTP request attempt failed to https://raw.githubusercontent.com/abpframework/abp/dev/latest-versions.json with an error: The SSL connection could not be established, see inner exception.. Waiting 7 secs for the next try...
+
+Usage:
+
+    abp <command> <target> [options]
+
+Command List:
+
+    > add-module: Add a multi-package module to a solution by finding all packages of the module, finding related projects in the solution and adding each package to the corresponding project in the solution.
+    > add-package: Add a new ABP package to a project by adding related NuGet package dependencies and [DependsOn(...)] attributes.
+    > build: Builds a dotnet repository and dependent repositories or a solution.
+    > bundle: Bundles all third party styles and scripts required by modules and updates index.html file.
+    > clean: Delete all BIN and OBJ folders in current folder.
+    > clear-download-cache: Clears the templates download cache.
+    > cli: Update or remove ABP CLI. See https://abp.io/docs/latest/cli
+    > generate-proxy: Generates client service proxies and DTOs to consume HTTP APIs.
+    > get-source: Download the source code of the specified module.
+    > help: Show command line help. Write ` abp help <command> `
+    > install-libs: Install NPM Packages for MVC / Razor Pages and Blazor Server UI types.
+    > list-modules: List open source application modules
+    > list-templates: Lists available templates to be created.
+    > login: Sign in to https://account.abp.io/.
+    > login-info: Show your login info.
+    > logout: Sign out from https://account.abp.io/.
+    > mcp: Runs the local MCP server and outputs client configuration for AI tool integration.
+    > new: Generate a new solution based on the ABP startup templates.
+    > prompt: Starts with prompt mode.
+    > remove-proxy: Remove client service proxies and DTOs to consume HTTP APIs.
+    > suite: Install, update, remove or start ABP Suite. See https://abp.io/suite.
+    > switch-to-local: Changes all NuGet package references to local project references for all the .csproj files in the specified folder (and all its subfolders with any deep)
+    > switch-to-nightly: Switches packages to nightly preview ABP version.
+    > switch-to-prerc: Switches npm packages to pre-rc ABP version.
+    > switch-to-preview: Switches packages to preview ABP version.
+    > switch-to-stable: Switches packages to stable ABP version from preview version.
+    > translate: Mainly used to translate ABP's resources (JSON files) easier.
+    > update: Update all ABP related NuGet packages and NPM packages in a solution or project to the latest version.
+
+To get a detailed help for a command:
+
+    abp help <command>
+
+See the documentation for more info: https://abp.io/docs/latest/cli
+
+ABP CLI 10.1.1
+Creating your project...
+Project name: DCSWebHMI
+The option you provided for Database Provider is invalid!
+ABP CLI 8.3.4
+A newer stable version of the ABP CLI is available: 10.1.1.
+
+Update Command: 
+dotnet tool update -g Volo.Abp.Cli
+
+
+Usage:
+
+    abp <command> <target> [options]
+
+Command List:
+
+    > help: Show command line help. Write ` abp help <command> `
+    > prompt: Starts with prompt mode.
+    > new: Generate a new solution based on the ABP startup templates.
+    > get-source: Download the source code of the specified module.
+    > update: Update all ABP related NuGet packages and NPM packages in a solution or project to the latest version.
+    > add-package: Add a new ABP package to a project by adding related NuGet package dependencies and [DependsOn(...)] attributes.
+    > add-module: Add a multi-package module to a solution by finding all packages of the module, finding related projects in the solution and adding each package to the corresponding project in the solution.
+    > list-modules: List open source application modules
+    > list-templates: Lists available templates to be created.
+    > login: Sign in to https://account.abp.io/.
+    > login-info: Show your login info.
+    > logout: Sign out from https://account.abp.io/.
+    > generate-proxy: Generates client service proxies and DTOs to consume HTTP APIs.
+    > remove-proxy: Remove client service proxies and DTOs to consume HTTP APIs.
+    > suite: Install, update, remove or start ABP Suite. See https://abp.io/suite.
+    > switch-to-preview: Switches packages to preview ABP version.
+    > switch-to-stable: Switches packages to stable ABP version from preview version.
+    > switch-to-nightly: Switches packages to nightly preview ABP version.
+    > switch-to-prerc: Switches npm packages to pre-rc ABP version.
+    > switch-to-local: Changes all NuGet package references to local project references for all the .csproj files in the specified folder (and all its subfolders with any deep)
+    > translate: Mainly used to translate ABP's resources (JSON files) easier.
+    > build: Builds a dotnet repository and dependent repositories or a solution.
+    > bundle: Bundles all third party styles and scripts required by modules and updates index.html file.
+    > create-migration-and-run-migrator 
+    > install-libs: Install NPM Packages for MVC / Razor Pages and Blazor Server UI types.
+    > clean: Delete all BIN and OBJ folders in current folder.
+    > cli: Update or remove ABP CLI. See https://abp.io/docs/latest/cli
+    > clear-download-cache: Clears the templates download cache.
+    > recreate-initial-migration: This is a internal command. Please run 'abp recreate-initial-migration' command in abp or volo root directory.
+
+To get a detailed help for a command:
+
+    abp help <command>
+
+See the documentation for more info: https://abp.io/docs/latest/cli
+
+ABP CLI 8.3.4
+Creating your project...
+Project name: DCS_WebHMI
+DBMS: Oracle
+Output folder: C:\Users\Administrator
+The latest template version (10.1.1) is different than the CLI version (8.3.4). This may cause compatibility issues.
+Please upgrade/downgrade the CLI version to the template version.
+> dotnet tool uninstall -g volo.abp.cli
+> dotnet tool install -g volo.abp.cli --version "10.1.*"
+Downloading template: app, version: 10.1.1
+Theme: LeptonXLite
+Check out the documents at https://abp.io/docslatest/solution-templates/layered-web-application
+'DCS_WebHMI' has been successfully created to 'C:\Users\Administrator'
+NOTICE: The following tools are required to run your solution:
+	* Redis is not installed or not running on your computer.
+Creating openiddict.pfx file on C:\Users\Administrator\src\DCS_WebHMI.Web
+Access to the path 'C:\Users\Administrator\Application Data' is denied.
+System.UnauthorizedAccessException: Access to the path 'C:\Users\Administrator\Application Data' is denied.
+   at System.IO.Enumeration.FileSystemEnumerator`1.CreateRelativeDirectoryHandle(ReadOnlySpan`1 relativePath, String fullPath)
+   at System.IO.Enumeration.FileSystemEnumerator`1.MoveNext()
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.IO.Directory.GetFiles(String path, String searchPattern, EnumerationOptions enumerationOptions)
+   at Volo.Abp.Cli.Commands.ProjectCreationCommandBase.CreateInitialMigrationsAsync(ProjectBuildArgs projectArgs) in D:\ci\Jenkins\workspace\abp-volo-release\abp\framework\src\Volo.Abp.Cli.Core\Volo\Abp\Cli\Commands\ProjectCreationCommandBase.cs:line 517
+   at Volo.Abp.Cli.Commands.NewCommand.ExecuteAsync(CommandLineArgs commandLineArgs) in D:\ci\Jenkins\workspace\abp-volo-release\abp\framework\src\Volo.Abp.Cli.Core\Volo\Abp\Cli\Commands\NewCommand.cs:line 112
+   at Volo.Abp.Cli.CliService.RunInternalAsync(CommandLineArgs commandLineArgs) in D:\ci\Jenkins\workspace\abp-volo-release\abp\framework\src\Volo.Abp.Cli.Core\Volo\Abp\Cli\CliService.cs:line 174
+   at Volo.Abp.Cli.CliService.RunAsync(String[] args) in D:\ci\Jenkins\workspace\abp-volo-release\abp\framework\src\Volo.Abp.Cli.Core\Volo\Abp\Cli\CliService.cs:line 80

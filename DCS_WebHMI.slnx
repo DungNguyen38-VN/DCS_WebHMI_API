@@ -1,0 +1,38 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="DCS_WebHMI.Caching/DCS_WebHMI.Caching.csproj" Id="1cfbe7e8-7eb2-4f93-9686-8d32e2b53c8c" />
+    <Project Path="DCS_WebHMI.Report/DCS_WebHMI.Report.csproj" Id="d7dc1030-66a9-46fc-ae90-f48f9a93de1f" />
+    <Project Path="src/DCS_WebHMI.Application.Contracts/DCS_WebHMI.Application.Contracts.csproj" />
+    <Project Path="src/DCS_WebHMI.Application/DCS_WebHMI.Application.csproj" />
+    <Project Path="src/DCS_WebHMI.AuthServer/DCS_WebHMI.AuthServer.csproj" />
+    <Project Path="src/DCS_WebHMI.Blazor.Client/DCS_WebHMI.Blazor.Client.csproj" />
+    <Project Path="src/DCS_WebHMI.Blazor.Server.Tiered/DCS_WebHMI.Blazor.Server.Tiered.csproj" />
+    <Project Path="src/DCS_WebHMI.Blazor.Server/DCS_WebHMI.Blazor.Server.csproj" />
+    <Project Path="src/DCS_WebHMI.Blazor.WebApp.Client/DCS_WebHMI.Blazor.WebApp.Client.csproj" />
+    <Project Path="src/DCS_WebHMI.Blazor.WebApp.Tiered.Client/DCS_WebHMI.Blazor.WebApp.Tiered.Client.csproj" />
+    <Project Path="src/DCS_WebHMI.Blazor.WebApp.Tiered/DCS_WebHMI.Blazor.WebApp.Tiered.csproj" />
+    <Project Path="src/DCS_WebHMI.Blazor.WebApp/DCS_WebHMI.Blazor.WebApp.csproj" />
+    <Project Path="src/DCS_WebHMI.Blazor/DCS_WebHMI.Blazor.csproj" />
+    <Project Path="src/DCS_WebHMI.DbMigrator/DCS_WebHMI.DbMigrator.csproj" />
+    <Project Path="src/DCS_WebHMI.Domain.Shared/DCS_WebHMI.Domain.Shared.csproj" />
+    <Project Path="src/DCS_WebHMI.Domain/DCS_WebHMI.Domain.csproj" />
+    <Project Path="src/DCS_WebHMI.EntityFrameworkCore/DCS_WebHMI.EntityFrameworkCore.csproj" />
+    <Project Path="src/DCS_WebHMI.HttpApi.Client/DCS_WebHMI.HttpApi.Client.csproj" />
+    <Project Path="src/DCS_WebHMI.HttpApi.Host/DCS_WebHMI.HttpApi.Host.csproj" />
+    <Project Path="src/DCS_WebHMI.HttpApi.HostWithIds/DCS_WebHMI.HttpApi.HostWithIds.csproj" />
+    <Project Path="src/DCS_WebHMI.HttpApi/DCS_WebHMI.HttpApi.csproj" />
+    <Project Path="src/DCS_WebHMI.MongoDB/DCS_WebHMI.MongoDB.csproj" />
+    <Project Path="src/DCS_WebHMI.ReportGenerator/DCS_WebHMI.ReportGenerator.csproj" />
+    <Project Path="src/DCS_WebHMI.Web.Host/DCS_WebHMI.Web.Host.csproj" />
+    <Project Path="src/DCS_WebHMI.Web/DCS_WebHMI.Web.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/DCS_WebHMI.Application.Tests/DCS_WebHMI.Application.Tests.csproj" />
+    <Project Path="test/DCS_WebHMI.Domain.Tests/DCS_WebHMI.Domain.Tests.csproj" />
+    <Project Path="test/DCS_WebHMI.EntityFrameworkCore.Tests/DCS_WebHMI.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/DCS_WebHMI.HttpApi.Client.ConsoleTestApp/DCS_WebHMI.HttpApi.Client.ConsoleTestApp.csproj" />
+    <Project Path="test/DCS_WebHMI.TestBase/DCS_WebHMI.TestBase.csproj" />
+    <Project Path="test/DCS_WebHMI.Web.Tests/DCS_WebHMI.Web.Tests.csproj" />
+    <Project Path="test/PdfReportTest/PdfReportTest/PdfReportTest.csproj" />
+  </Folder>
+</Solution>

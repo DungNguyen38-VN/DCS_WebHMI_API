@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>DCS_WebHMI</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DCS_WebHMI.Domain\DCS_WebHMI.Domain.csproj" />
+    <ProjectReference Include="..\DCS_WebHMI.Application.Contracts\DCS_WebHMI.Application.Contracts.csproj" />
+    <ProjectReference Include="..\DCS_WebHMI.EntityFrameworkCore\DCS_WebHMI.EntityFrameworkCore.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="14.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.5">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="NPOI" Version="2.7.6" />
+    <PackageReference Include="QuestPDF" Version="2026.2.4" />
+    <PackageReference Include="Volo.Abp.Account.Application" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.AspNetCore.Mvc" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.AutoMapper" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.Identity.Application" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Application" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Application" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Application" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Application" Version="10.2.0" />
+  </ItemGroup>
+
+</Project>

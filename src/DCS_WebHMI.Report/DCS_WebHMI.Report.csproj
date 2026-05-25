@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>DCS_WebHMI.Report</RootNamespace>
+  </PropertyGroup>
+
+ 
+
+  <ItemGroup>
+    <ProjectReference Include="..\DCS_WebHMI.Application.Contracts\DCS_WebHMI.Application.Contracts.csproj" />
+    <ProjectReference Include="..\DCS_WebHMI.Domain\DCS_WebHMI.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 嵌入模板文件到程序集 -->
+    <EmbeddedResource Include="Templates\**\*.*" />
+    <EmbeddedResource Include="Styles\**\*.json" />
+  </ItemGroup>
+
+</Project>

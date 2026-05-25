@@ -1,0 +1,103 @@
+{
+  "Page": {
+    "Size": "A4",
+    "Margins": {
+      "Top": 20.0,
+      "Bottom": 20.0,
+      "Left": 25.0,
+      "Right": 25.0
+    },
+    "Orientation": "Portrait"
+  },
+  "Header": {
+    "Height": 80.0,
+    "Left": {
+      "Elements": [
+        {
+          "Type": "Image",
+          "ImageConfig": {
+            "ImagePath": "",
+            "Source": "C:/Users/AdministratorDCS_WebHMI/date/images/Primetals.jpg",
+            "WidthCm": 4.0,
+            "HeightCm": 2.0,
+            "MaintainAspectRatio": true,
+            "Alignment": "Left"
+          },
+          "TextConfig": null,
+          "TableConfig": null,
+          "ChartConfig": null
+        }
+      ]
+    },
+    "Center": {
+      "Elements": [
+        {
+          "Type": "Text",
+          "TextConfig": {
+            "Content": "卓立PLTCM",
+            "FontFamily": "Arial",
+            "FontSize": 20.0,
+            "FontWeight": "Bold",
+            "Alignment": "Center",
+            "Color": "Black",
+            "LineHeight": null,
+            "IsHyperlink": false,
+            "HyperlinkUrl": null
+          },
+          "TableConfig": null,
+          "ChartConfig": null,
+          "ImageConfig": null
+        }
+      ]
+    },
+    "Right": {
+      "Elements": [
+        {
+          "Type": "Image",
+          "ImageConfig": {
+            "ImagePath": "",
+            "Source": "C:/Users/AdministratorDCS_WebHMI/date/images/Primetals.jpg",
+            "WidthCm": 4.0,
+            "HeightCm": 2.0,
+            "MaintainAspectRatio": true,
+            "Alignment": "Right"
+          },
+          "TextConfig": null,
+          "TableConfig": null,
+          "ChartConfig": null
+        }
+      ]
+    },
+    "ShowDivider": true,
+    "DividerColor": "Gray",
+    "DividerThickness": 0.5
+  },
+  "Footer": {
+    "Height": 40.0,
+    "ShowPageNumbers": true,
+    "PageNumberFormat": "第 {current} 页 / 共 {total} 页",
+    "ShowDivider": true,
+    "DividerColor": "Gray",
+    "DividerThickness": 0.5,
+    "AdditionalElements": [
+      {
+        "Type": "Text",
+        "TextConfig": {
+          "Content": "生成时间：{{GeneratedTime:yyyy-MM-dd HH-mm-ss}}",
+          "FontFamily": "Arial",
+          "FontSize": 10.0,
+          "FontWeight": "Normal",
+          "Alignment": "Right",
+          "Color": "Black",
+          "LineHeight": null,
+          "IsHyperlink": false,
+          "HyperlinkUrl": null
+        },
+        "TableConfig": null,
+        "ChartConfig": null,
+        "ImageConfig": null
+      }
+    ]
+  },
+  "ContentSections": []
+}

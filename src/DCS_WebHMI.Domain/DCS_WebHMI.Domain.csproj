@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>DCS_WebHMI</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Shared\Localization\DCS_WebHMI\en.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Shared\Localization\DCS_WebHMI\en.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DCS_WebHMI.Application.Contracts\DCS_WebHMI.Application.Contracts.csproj" />
+    <ProjectReference Include="..\DCS_WebHMI.Domain.Shared\DCS_WebHMI.Domain.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.5">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="Volo.Abp.Caching.StackExchangeRedis" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.Emailing" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.Identity.Domain" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Domain.Identity" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.BackgroundJobs.Domain" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.AuditLogging.Domain" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Domain" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Domain" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Domain" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.OpenIddict.Domain" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Domain.OpenIddict" Version="10.2.0" />
+  </ItemGroup>
+
+</Project>

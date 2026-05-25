@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace WebHMI.API.Charts.Models
+{
+    public class NotConnectedToApiException : Exception
+    {
+        public NotConnectedToApiException(string message) : base(message)
+        {
+        }
+    }
+}

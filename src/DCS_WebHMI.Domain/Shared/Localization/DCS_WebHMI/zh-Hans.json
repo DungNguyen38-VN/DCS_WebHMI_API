@@ -1,0 +1,10 @@
+﻿{
+  "culture": "zh-Hans",
+  "texts": {
+    "SteelCoil:NotFound": "钢卷 {0} 未找到。",
+    "SteelCoil:AlreadyExists": "钢卷 {0} 已存在。",
+    "Roller:Status:Normal": "正常",
+    "Roller:Status:Fault": "故障",
+    "Permission:ViewSteelCoil": "查看钢卷数据"
+  }
+}

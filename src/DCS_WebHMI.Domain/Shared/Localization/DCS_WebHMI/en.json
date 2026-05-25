@@ -1,0 +1,10 @@
+﻿{
+  "culture": "en",
+  "texts": {
+    "SteelCoil:NotFound": "Steel coil {0} not found.",
+    "SteelCoil:AlreadyExists": "Steel coil {0} already exists.",
+    "Roller:Status:Normal": "Normal",
+    "Roller:Status:Fault": "Fault",
+    "Permission:ViewSteelCoil": "View steel coil data"
+  }
+}

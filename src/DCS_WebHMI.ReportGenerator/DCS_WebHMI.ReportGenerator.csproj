@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>DCS_WebHMI.ReportGenerator</RootNamespace>
+    <GenerateEmbeddedFilesManifest>true</GenerateEmbeddedFilesManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ABP框架 -->
+    <PackageReference Include="Volo.Abp.Core" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.Ddd.Domain" Version="10.2.0" />
+    <PackageReference Include="Volo.Abp.BackgroundJobs.Abstractions" Version="10.2.0" />
+    
+    <!-- Microsoft 扩展 -->
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.5" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.5" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.5" />
+    <PackageReference Include="Microsoft.Extensions.FileProviders.Embedded" Version="10.0.5" />
+    
+    <!-- 报表生成核心库 -->
+    <PackageReference Include="QuestPDF" Version="2026.2.4" />
+    <PackageReference Include="EPPlus" Version="7.5.2" />
+    <PackageReference Include="CsvHelper" Version="33.0.1" />
+    
+    <!-- HTML 渲染（如需从HTML生成PDF） -->
+    <PackageReference Include="HtmlAgilityPack" Version="1.11.71" />
+    
+    <!-- 图表支持（如需在报表中生成图表） -->
+    <PackageReference Include="ScottPlot" Version="5.0.45" />
+    
+    <!-- 本地化支持 -->
+    <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Templates\**\*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DCS_WebHMI.Application.Contracts\DCS_WebHMI.Application.Contracts.csproj" />
+    <ProjectReference Include="..\DCS_WebHMI.Application\DCS_WebHMI.Application.csproj" />
+    <ProjectReference Include="..\DCS_WebHMI.Domain.Shared\DCS_WebHMI.Domain.Shared.csproj" />
+    <ProjectReference Include="..\DCS_WebHMI.Domain\DCS_WebHMI.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

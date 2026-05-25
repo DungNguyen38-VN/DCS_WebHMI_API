@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Jering.Javascript.NodeJS" Version="6.3.1" />
+    <PackageReference Include="Microsoft.Playwright" Version="1.41.0" />
+    <PackageReference Include="Svg" Version="3.4.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Managers\ProductionHistory\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WebHMI.Core\WebHMI.Core.csproj" />
+  </ItemGroup>
+
+</Project>
